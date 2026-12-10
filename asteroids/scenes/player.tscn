@@ -63,11 +63,8 @@ rotation = 1.5708
 sprite_frames = SubResource("SpriteFrames_jl8d2")
 animation = &"thrusters"
 autoplay = "thrusters"
-frame = 1
-frame_progress = 0.179622
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-visible = false
 position = Vector2(-1, 0)
 shape = SubResource("CircleShape2D_biyqo")
