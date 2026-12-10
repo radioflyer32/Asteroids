@@ -58,6 +58,8 @@ radius = 6.0
 script = ExtResource("1_6vouo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+texture_repeat = 1
 position = Vector2(9, -8)
 rotation = 1.5708
 sprite_frames = SubResource("SpriteFrames_jl8d2")
