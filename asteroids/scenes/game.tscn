@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://2nfwoprft0tp"]
+
+[ext_resource type="PackedScene" uid="uid://kjjejlkxnfun" path="res://scenes/player.tscn" id="1_l2ogo"]
+
+[sub_resource type="TileSet" id="TileSet_3qhih"]
+
+[node name="Game" type="Node2D"]
+
+[node name="TileMapLayer-Background" type="TileMapLayer" parent="."]
+tile_set = SubResource("TileSet_3qhih")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_l2ogo")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
