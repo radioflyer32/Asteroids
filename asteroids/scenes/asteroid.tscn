@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://7ygmy5j4e3kq"]
+
+[ext_resource type="Texture2D" uid="uid://co6jkqd73ew23" path="res://assets/sprites/sprite_sheet.png" id="1_akfqu"]
+[ext_resource type="PackedScene" uid="uid://blc5m28ju5y54" path="res://scenes/killzone.tscn" id="2_6mo6b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6mo6b"]
+size = Vector2(46, 46)
+
+[node name="Asteroid" type="Node2D" unique_id=193305375]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1274166493]
+texture = ExtResource("1_akfqu")
+region_enabled = true
+region_rect = Rect2(0, 32, 47.943, 48)
+
+[node name="Killzone" parent="." unique_id=1326136237 instance=ExtResource("2_6mo6b")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1297072524]
+shape = SubResource("RectangleShape2D_6mo6b")

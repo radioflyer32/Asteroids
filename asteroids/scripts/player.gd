@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-@export var thrust_acceleration: float = 50
-@export var max_speed: float = 500
+@export var thrust_acceleration: float = 25
+@export var max_speed: float = 400
 @export var friction: float = 0.0 # Adjust up if you want the ship to slow down over time
 @export var speed = 200
 @export var rotation_speed = 3.5
@@ -32,7 +32,7 @@ func _physics_process(delta: float) -> void:
 	rotation += rotation_direction * rotation_speed * delta
 	move_and_slide()
 	
-	# Need to get reference for screen_size.....
+	# wrap to other side of screen if edge crossed
 	position.x = wrapf(position.x, -(screen_size / 2).x, (screen_size / 2).x)
 	position.y = wrapf(position.y, -(screen_size / 2).y, (screen_size / 2).y)
 	
