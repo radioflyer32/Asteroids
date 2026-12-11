@@ -14,7 +14,7 @@ var spawn_number = 4
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	print("Spawning")
+	#print("Spawning")
 	spawn_wave(spawn_number)
 		
 func spawn_wave(count: int) -> void:
@@ -22,9 +22,9 @@ func spawn_wave(count: int) -> void:
 		spawn_asteroid()
 	
 func spawn_asteroid() -> void:
-	print ("in spawn_asteroid()")
+	#print ("in spawn_asteroid()")
 	if asteroid_scene != null:
-		print("asteroid_scene is NOT null...")
+		#print("asteroid_scene is NOT null...")
 		var asteroid = asteroid_scene.instantiate()
 		var spawn_pos := get_edge_spawn_position()
 		asteroid.position = spawn_pos
@@ -42,7 +42,7 @@ func spawn_asteroid() -> void:
 	
 		add_child(asteroid)
 	else:
-		print("asteroid_scene is evidently null...")
+		#print("asteroid_scene is evidently null...")
 		return
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.

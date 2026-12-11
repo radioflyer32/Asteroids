@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-@export var thrust_acceleration: float = 25
-@export var max_speed: float = 400
+@export var thrust_acceleration: float = 15
+@export var max_speed: float = 1000
 @export var friction: float = 0.0 # Adjust up if you want the ship to slow down over time
 @export var speed = 200
 @export var rotation_speed = 3.5
