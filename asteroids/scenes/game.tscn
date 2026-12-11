@@ -23,7 +23,6 @@ texture = ExtResource("1_6vwpm")
 0:2/size_in_atlas = Vector2i(3, 3)
 0:2/next_alternative_id = 3
 0:2/0 = 0
-0:2/2 = 2
 3:2/size_in_atlas = Vector2i(3, 3)
 3:2/0 = 0
 6:2/size_in_atlas = Vector2i(2, 2)
@@ -33,6 +32,8 @@ texture = ExtResource("1_6vwpm")
 
 [sub_resource type="TileSet" id="TileSet_3qhih"]
 sources/0 = SubResource("TileSetAtlasSource_7lupn")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lbhrr"]
 
 [node name="Game" type="Node2D" unique_id=980446916]
 
@@ -45,6 +46,11 @@ tile_set = SubResource("TileSet_3qhih")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1724836227]
 
 [node name="Killzone" parent="." unique_id=1326136237 instance=ExtResource("3_lbhrr")]
+collision_layer = 2
 
-[node name="Asteroid" parent="." unique_id=193305375 instance=ExtResource("4_lbhrr")]
-position = Vector2(35, -54)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=627628626]
+position = Vector2(645, -22)
+shape = SubResource("RectangleShape2D_lbhrr")
+
+[node name="Asteroid" parent="." unique_id=1554904964 instance=ExtResource("4_lbhrr")]
+position = Vector2(111, 0)

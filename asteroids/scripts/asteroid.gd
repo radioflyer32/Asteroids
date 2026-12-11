@@ -1,4 +1,4 @@
-extends AnimatedSprite2D
+extends Node2D
 
 @export var min_speed: float = 25
 @export var max_speed: float = 100
