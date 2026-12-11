@@ -8,8 +8,6 @@ extends Node2D
 
 var velocity: Vector2 = Vector2.ZERO
 var spin_speed: float = 0.0
-# Tracks number of full asteroids populating the game
-var asteroid_pop = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -27,5 +25,6 @@ func _process(delta: float) -> void:
 	rotation += spin_speed * delta
 	
 	# wrap to other side of screen if edge crossed
-	position.x = wrapf(position.x, -(screen_size / 2).x, (screen_size / 2).x)
-	position.y = wrapf(position.y, -(screen_size / 2).y, (screen_size / 2).y)
+	var half_screen = screen_size /2.0
+	position.x = wrapf(position.x, -(half_screen).x, (half_screen).x)
+	position.y = wrapf(position.y, -(half_screen).y, (half_screen).y)
